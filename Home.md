@@ -1,7 +1,7 @@
 Welcome to the Color-Variety wiki!
 
 Here is a complete list of color functions and PS1 color codes :
-
+```
 void resetcolor();
 
 void printf_red(char *__std_out);
@@ -201,3 +201,4 @@ void clr_candyapple();    // \033[1;38;5;9m
 void clr_emerald();      // \033[1;38;5;121m
 void clr_forestgreen(); // \033[1;38;5;2m
 void clr_caramel();    // \033[1;38;5;166m
+```
